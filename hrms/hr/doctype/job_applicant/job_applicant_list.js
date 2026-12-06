@@ -10,13 +10,13 @@ frappe.listview_settings["Job Applicant"] = {
 
 	get_indicator: function (doc) {
 		if (doc.status === "Accepted") {
-			return [__(doc.status), "green", "status,=," + doc.status];
+			return [__(doc.status, null, "Job Applicant"), "green", "status,=," + doc.status];
 		} else if (doc.status === "Shortlisted") {
-			return [__(doc.status), "blue", "status,=," + doc.status];
+			return [__(doc.status, null, "Job Applicant"), "blue", "status,=," + doc.status];
 		} else if (["Open", "Replied"].includes(doc.status)) {
-			return [__(doc.status), "orange", "status,=," + doc.status];
+			return [__(doc.status, null, "Job Applicant"), "orange", "status,=," + doc.status];
 		} else if (["Hold", "Rejected"].includes(doc.status)) {
-			return [__(doc.status), "red", "status,=," + doc.status];
+			return [__(doc.status, null, "Job Applicant"), "red", "status,=," + doc.status];
 		}
 	},
 };

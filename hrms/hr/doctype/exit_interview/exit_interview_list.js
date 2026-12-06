@@ -7,7 +7,7 @@ frappe.listview_settings["Exit Interview"] = {
 			Completed: "green",
 			Cancelled: "red",
 		};
-		return [__(doc.status), status_color[doc.status], "status,=," + doc.status];
+		return [__(doc.status, null, "Exit Interview"), status_color[doc.status], "status,=," + doc.status];
 	},
 
 	onload: function (listview) {

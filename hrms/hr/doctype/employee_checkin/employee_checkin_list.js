@@ -2,7 +2,7 @@ frappe.listview_settings["Employee Checkin"] = {
 	add_fields: ["offshift"],
 	get_indicator: function (doc) {
 		if (doc.offshift) {
-			return [__("Off-Shift"), "yellow", "offshift,=,1"];
+			return [__("Off-Shift", null, "Employee Checkin"), "yellow", "offshift,=,1"];
 		}
 	},
 	onload: function (listview) {

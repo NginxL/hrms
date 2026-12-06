@@ -9,7 +9,7 @@ frappe.listview_settings["Goal"] = {
 			Archived: "gray",
 			Closed: "red",
 		};
-		return [__(doc.status), status_color[doc.status], "status,=," + doc.status];
+		return [__(doc.status, null, "Goal"), status_color[doc.status], "status,=," + doc.status];
 	},
 
 	formatters: {

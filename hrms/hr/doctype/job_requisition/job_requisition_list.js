@@ -8,7 +8,7 @@ frappe.listview_settings["Job Requisition"] = {
 			Cancelled: "gray",
 			"On Hold": "gray",
 		};
-		return [__(doc.status), status_color[doc.status], "status,=," + doc.status];
+		return [__(doc.status, null, "Job Requisition"), status_color[doc.status], "status,=," + doc.status];
 	},
 
 	formatters: {

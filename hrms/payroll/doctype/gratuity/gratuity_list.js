@@ -7,6 +7,6 @@ frappe.listview_settings["Gratuity"] = {
 			Paid: "green",
 			Unpaid: "orange",
 		};
-		return [__(doc.status), status_color[doc.status], "status,=," + doc.status];
+		return [__(doc.status, null, "Gratuity"), status_color[doc.status], "status,=," + doc.status];
 	},
 };

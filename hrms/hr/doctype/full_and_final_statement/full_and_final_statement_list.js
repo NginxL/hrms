@@ -6,6 +6,6 @@ frappe.listview_settings["Full and Final Statement"] = {
 			Paid: "green",
 			Cancelled: "red",
 		};
-		return [__(doc.status), colors[doc.status], "status,=," + doc.status];
+		return [__(doc.status, null, "Full and Final Statement"), colors[doc.status], "status,=," + doc.status];
 	},
 };

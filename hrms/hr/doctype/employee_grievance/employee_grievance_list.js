@@ -7,6 +7,6 @@ frappe.listview_settings["Employee Grievance"] = {
 			Resolved: "green",
 			Invalid: "grey",
 		};
-		return [__(doc.status), colors[doc.status], "status,=," + doc.status];
+		return [__(doc.status, null, "Employee Grievance"), colors[doc.status], "status,=," + doc.status];
 	},
 };

@@ -7,6 +7,6 @@ frappe.listview_settings["Interview"] = {
 			Cleared: "green",
 			Rejected: "red",
 		};
-		return [__(doc.status), status_color[doc.status], "status,=," + doc.status];
+		return [__(doc.status, null, "Interview"), status_color[doc.status], "status,=," + doc.status];
 	},
 };

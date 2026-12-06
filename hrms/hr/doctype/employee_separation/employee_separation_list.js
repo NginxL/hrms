@@ -3,7 +3,7 @@ frappe.listview_settings["Employee Separation"] = {
 	filters: [["boarding_status", "=", "Pending"]],
 	get_indicator: function (doc) {
 		return [
-			__(doc.boarding_status),
+			__(doc.boarding_status, null, "Employee Separation"),
 			frappe.utils.guess_colour(doc.boarding_status),
 			"boarding_status,=," + doc.boarding_status,
 		];

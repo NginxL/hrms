@@ -12,6 +12,6 @@ frappe.listview_settings["Payroll Entry"] = {
 			Failed: "red",
 			Cancelled: "red",
 		};
-		return [__(doc.status), status_color[doc.status], "status,=," + doc.status];
+		return [__(doc.status, null, "Payroll Entry"), status_color[doc.status], "status,=," + doc.status];
 	},
 };

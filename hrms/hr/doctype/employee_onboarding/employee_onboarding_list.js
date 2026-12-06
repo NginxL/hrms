@@ -8,7 +8,7 @@ frappe.listview_settings["Employee Onboarding"] = {
 	filters: [["boarding_status", "!=", "Completed"]],
 	get_indicator: function (doc) {
 		return [
-			__(doc.boarding_status),
+			__(doc.boarding_status, null, "Employee Onboarding"),
 			STATUS_COLORS[doc.boarding_status] || frappe.utils.guess_colour(doc.boarding_status),
 			"boarding_status,=," + doc.boarding_status,
 		];
